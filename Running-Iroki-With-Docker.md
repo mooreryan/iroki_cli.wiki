@@ -130,12 +130,17 @@ And here is an example of running a command. First download the test files.
 ```
 \curl https://raw.githubusercontent.com/mooreryan/iroki/master/spec/test_files/basic.tre > ~/Downloads/basic.tre
 \curl https://raw.githubusercontent.com/mooreryan/iroki/master/spec/test_files/basic_color_map_with_tags.txt > ~/Downloads/basic_color_map_with_tags.txt
-
 ```
+
+Then run the program.
 
 ```
 $ iroki_docker --infile ~/Downloads/basic.tre --color-map ~/Downloads/basic_color_map_with_tags.txt --color-branches --color-taxa-names --exact --outfile ~/Desktop/hehe.nex --auto-color kelly
+```
 
+You should see output similar to this: 
+
+```
 RUNNING COMMAND: docker pull mooreryan/iroki
 
 
