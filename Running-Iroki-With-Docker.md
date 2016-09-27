@@ -13,6 +13,8 @@ Check to make sure everything is working by typing
 
     $ docker info
 
+*Note*: Don't type the `$`. It just signals that the above was a command entered into the terminal.
+
 ### Possible Errors
 
 #### Linux
