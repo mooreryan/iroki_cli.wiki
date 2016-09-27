@@ -31,9 +31,8 @@ Try the following (replace `mooreryan` with your user name):
 
 ##### Using Docker for Mac
 
-If you are not sure whether to chose the stable or the beta version, choose the stable version.
-
-If you were previously using Docker Toolbox, then you might need to follow the instructions here: [Docker for Mac vs. Docker Toolbox](https://docs.docker.com/docker-for-mac/docker-toolbox/).
+- If you are not sure whether to chose the stable or the beta version, choose the stable version.
+- If you were previously using Docker Toolbox, then you might need to follow the instructions here: [Docker for Mac vs. Docker Toolbox](https://docs.docker.com/docker-for-mac/docker-toolbox/).
 
 ##### Using Docker Toolbox
 
