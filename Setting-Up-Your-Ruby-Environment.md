@@ -4,7 +4,7 @@ One way of running Iroki is to download the source code from GitHub and running 
 
 In this tutorial we will set up a working Ruby environment. If you are using OS X or Linux, it is likely that you already have Ruby installed. Using this Ruby may be fine, but in this tutorial we will be using [RVM](https://rvm.io/) to manage Ruby so we can have more control.
 
-## Install RVM
+## Install RVM`
 
 *See [Installing RVM](https://rvm.io/rvm/install) for more info.*
 
