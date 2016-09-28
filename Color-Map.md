@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Making The Color Map File](#making-the-color-map-file)
+  - [File Format](#file-format)
+  - [Examples](#examples)
+    - [Two Column Color Maps](#two-column-color-maps)
+      - [Color labels and branches](#color-labels-and-branches)
+      - [Color labels only](#color-labels-only)
+      - [Color branches only](#color-branches-only)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Making The Color Map File
 
 The color map file is where the magic of Iroki happens! In this tutorial we will explain how to make and use color maps with Iroki.
