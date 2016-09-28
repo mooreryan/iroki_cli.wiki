@@ -16,7 +16,7 @@ Each of the following examples will add color annotations to the following tree:
 (s1,(s2,(s3,(s4,(s5,(s6,s7))))));
 ```
 
-*Note: The newick file is available for download [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic.tre).*
+The newick file is available for download [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic.tre).
 
 ### Two Column Color Maps
 
@@ -26,6 +26,8 @@ In its simplest form, the color map has two columns `name` and `color`. The name
 -------|------
 seq 1  | red
 seq 2  | blue
+
+The color map file is available for download [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1.color_map).
 
 In the above color map, the labels and branches of the sequences named "s1" and "s2" would be matched. However, whether label only, branches only, or both labels and branches are colored depends on the command line options passed in to the Iroki program. 
 
@@ -40,7 +42,7 @@ To color both labels and branches, use these options
 --color-taxa-names
 ```
 
-and tree will look like this.
+and tree will look like this. ([download](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1_labels_and_branches.nex) it)
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_labels_and_branches.nex.png)
 
@@ -52,7 +54,7 @@ To color labels only, use these options
 --color-taxa-names
 ```
 
-and tree will look like this.
+and tree will look like this. ([download](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1_labels_only.nex) it)
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_labels_only.nex.png)
 
@@ -64,6 +66,7 @@ To color branches only, use these options
 --color-branches
 ```
 
-and tree will look like this.
+and tree will look like this. ([download](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1_branches_only.nex) it)
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_branches_only.nex.png)
+
