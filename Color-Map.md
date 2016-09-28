@@ -39,4 +39,4 @@ iroki -bte -c basic1.color_map -f basic.tre -o basic1.nex
 
 This will output a Nexus file called `basic1.nex`, which looks like this when rendered in FigTree.
 
-![basic1.nex.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic.nex.png)
+![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic.png)
