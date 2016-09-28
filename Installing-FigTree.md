@@ -12,3 +12,10 @@ Next open up the dmg. You should see something like this:
 
 ![FigTree dmg contents](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/figtree_dmg.png)
 
+To install the software, drag the `FigTree v1.4.2` icon to the Applications folder on your Mac.
+
+![Drag FigTree to Applications](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/drag_figtree_to_apps.png)
+
+After it is copying FigTree will be installed on your Mac and you can eject the dmg.
+
+![Eject the FigTree dmg](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/eject_figtree_dmg.png)
