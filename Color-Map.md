@@ -5,18 +5,17 @@
 - [Making The Color Map File](#making-the-color-map-file)
   - [File Format](#file-format)
   - [Default Color](#default-color)
-  - [Examples](#examples)
-    - [Two Column Color Maps](#two-column-color-maps)
-      - [Color labels and branches](#color-labels-and-branches)
-      - [Color labels only](#color-labels-only)
-      - [Color branches only](#color-branches-only)
-    - [Three Column Color Maps](#three-column-color-maps)
-      - [A simple example](#a-simple-example)
-      - [Without Tags](#without-tags)
-      - [With Tags](#with-tags)
-      - [Some with tags, some without tags](#some-with-tags-some-without-tags)
-      - [Valid but redundant](#valid-but-redundant)
-      - [Invalid color map](#invalid-color-map)
+  - [Two Column Color Maps](#two-column-color-maps)
+    - [Color labels and branches](#color-labels-and-branches)
+    - [Color labels only](#color-labels-only)
+    - [Color branches only](#color-branches-only)
+  - [Three Column Color Maps](#three-column-color-maps)
+    - [A simple example](#a-simple-example)
+    - [Without Tags](#without-tags)
+    - [With Tags](#with-tags)
+    - [Some with tags, some without tags](#some-with-tags-some-without-tags)
+    - [Valid but redundant](#valid-but-redundant)
+    - [Invalid color map](#invalid-color-map)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -40,17 +39,15 @@ This has a few implications.
 - If a cell in the color map is empty or missing, Iroki will assume that you want that item to be black. If you want to be more explicit, you can but `black` in any blank cell in the following examples.
 - If there are sequences in the tree that are NOT in the color map file, these sequences will also remain black.
 
-## Examples
+## Two Column Color Maps
 
-Each of the following examples will add color annotations to the following tree:
+Each of the examples for the two column color map will add color annotations to the following tree:
 
 ```
 (s1,(s2,(s3,(s4,(s5,(s6,s7))))));
 ```
 
 The newick file is available for download [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic.tre).
-
-### Two Column Color Maps
 
 In its simplest form, the color map has two columns `name` and `color`. The name refers to the label name of a leaf of the tree. The color can be specified as hex codes (e.g., `#00FF00` for green) or as the name of a color. For a complete list of colors available to use in the color map file, see [this](https://github.com/mooreryan/iroki/wiki/Colors) page.
 
@@ -65,7 +62,7 @@ In the above color map, the labels and branches of the sequences named "s1" and 
 
 *Note: See [here](https://github.com/mooreryan/iroki/wiki/Command-Line-Options) for more details on all available command line options.*
 
-#### Color labels and branches
+### Color labels and branches
 
 To color both labels and branches, use these options
 
@@ -78,7 +75,7 @@ and tree will look like this. ([download](https://raw.githubusercontent.com/wiki
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_labels_and_branches.nex.png)
 
-#### Color labels only
+### Color labels only
 
 To color labels only, use these options
 
@@ -90,7 +87,7 @@ and tree will look like this. ([download](https://raw.githubusercontent.com/wiki
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_labels_only.nex.png)
 
-#### Color branches only
+### Color branches only
 
 To color branches only, use these options
 
@@ -102,13 +99,13 @@ and tree will look like this. ([download](https://raw.githubusercontent.com/wiki
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_branches_only.nex.png)
 
-### Three Column Color Maps
+## Three Column Color Maps
 
 The three column color map is used when you want to color labels and branches separately.
 
 The three column color map has the following columns: `name`, `label color`, and `branch color`. 
 
-#### A simple example
+### A simple example
 
 \#Name | Label Color | Branch Color
 -------|-------------|-------------
@@ -119,7 +116,7 @@ In this example, the label of `s1` will be red while the branch will be green. S
 
 The last example was a simple one, but the color map is actually pretty flexible in the different ways that you can specify colors. Let's take a look.
 
-#### Without Tags
+### Without Tags
 
 Iroki will infer whether you want the label or the branch to be colored based on the column.
 
@@ -132,7 +129,7 @@ s4     | red         |
 s5     |             | red
 s6     |             | blue
 
-#### With Tags
+### With Tags
 
 Sometimes it is better to be explicit about what you are doing. Therefore you can use tags you can use tags to clarify things.
 
@@ -160,7 +157,7 @@ s7     |               | branch:red
 s8     |               | branch:blue
 
 
-#### Some with tags, some without tags
+### Some with tags, some without tags
 
 You can mix specifying colors with tags and without tags, and Iroki will know what to do.
 
@@ -172,7 +169,7 @@ s7     | blue          | branch:red
 s8     | red           | branch:blue
 
 
-#### Valid but redundant
+### Valid but redundant
 
 This color map is valid, but each row has redundant color specification.
 
@@ -183,7 +180,7 @@ s4     | branch:blue   | blue
 s4     | label:blue    | label:blue
 s4     | branch:blue   | branch:blue
 
-#### Invalid color map
+### Invalid color map
 
 This color map has rows which are all invalid because of ambiuguous color specification.
 
