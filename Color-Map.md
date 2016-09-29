@@ -18,9 +18,19 @@ The color map file is where the magic of Iroki happens! In this tutorial we will
 
 ## File Format
 
-The color map file is a plain text file with two or three tab-separated columns.
+- The color map file is a plain text file with two or three tab-separated columns.
+- Any line in the file that begins with a `#` will be treated as a comment and ignored.
+- Color names and hex codes are case insensitive.
+- Hex codes must begin with a `#`.
 
-Any line in the file that begins with a `#` will be treated as a comment and ignored.
+## Default Color
+
+The default color is `black`. 
+
+This has a few implications.
+
+- If a cell in the color map is empty or missing, Iroki will assume that you want that item to be black. If you want to be more explicit, you can but `black` in any blank cell in the following examples.
+- If there are sequences in the tree that are NOT in the color map file, these sequences will also remain black.
 
 ## Examples
 
@@ -38,8 +48,8 @@ In its simplest form, the color map has two columns `name` and `color`. The name
 
 \#Name | Color
 -------|------
-seq 1  | red
-seq 2  | blue
+s1     | red
+s2     | blue
 
 The color map file is available for download [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1.color_map).
 
@@ -83,4 +93,111 @@ To color branches only, use these options
 and tree will look like this. ([download](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1_branches_only.nex) it)
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_branches_only.nex.png)
+
+### Three Column Color Maps
+
+The three column color map is used when you want to color labels and branches separately.
+
+The three column color map has the following columns: `name`, `label color`, and `branch color`. 
+
+#### A simple example
+
+\#Name | Label Color | Branch Color
+-------|-------------|-------------
+s1     | red         | green
+s2     | blue        | red
+
+In this example, the label of `s1` will be red while the branch will be green. Similarly, the label for `s2` will be blue and the branch will be red.
+
+#### The color map is flexible
+
+The last example was a simple one, but the color map is actually pretty flexible in the different ways that you can specify colors. Let's take a look.
+
+#### Without Tags
+
+Iroki will infer whether you want the label or the branch to be colored based on the column.
+
+\#Name | Label Color | Branch Color
+-------|-------------|-------------
+s1     | blue        | red
+s2     | red         | blue
+s3     | blue        |
+s4     | red         |
+s5     |             | red
+s6     |             | blue
+
+#### With Tags
+
+Sometimes it is better to be explicit about what you are doing. Therefore you can use tags you can use tags to clarify things.
+
+Regardless of the column that a color specification is in, if it has a tag, Iroki will use the tag to infer whether to color the label or the branch.
+
+The following are all valid tags:
+
+- `label:red`
+- `label:#ff0000`
+- `branch:red`
+- `branch:#ff0000`
+
+
+Here is an example of using tags.
+
+\#Name | Label Color   | Branch Color
+-------|---------------|-------------
+s1     | label:blue    | branch:red
+s2     | label:red     | branch:blue
+s3     | branch:blue   | label:red
+s4     | branch:red    | label:blue
+s5     | label:blue    |
+s6     | label:red     |
+s7     |               | branch:red
+s8     |               | branch:blue
+
+
+#### Some with tags, some without tags
+
+You can mix specifying colors with tags and without tags, and Iroki will know what to do.
+
+\#Name | Label Color   | Branch Color
+-------|---------------|-------------
+s5     | label:blue    | red
+s6     | label:red     | blue
+s7     | blue          | branch:red
+s8     | red           | branch:blue
+
+
+#### Valid but redundant
+
+This color map is valid, but each row has redundant color specification.
+
+\#Name | Label Color   | Branch Color
+-------|---------------|-------------
+s4     | blue          | label:blue
+s4     | branch:blue   | blue
+s4     | label:blue    | label:blue
+s4     | branch:blue   | branch:blue
+
+#### Invalid color map
+
+This color map has rows which are all invalid because of ambiuguous color specification.
+
+\#Name | Label Color   | Branch Color
+-------|---------------|-------------
+s1     | blue          | label:red
+s2     | label:blue    | label:red
+s3     | branch:blue   | red
+s4     | branch:blue   | branch:red
+s5     |               | label:blue
+s6     | branch:blue   |
+
+Here are the reasons why each row is invalid...
+
+- `s1` and `s2` specify both `blue` and `red` for label color
+- `s3` and `s4` specify both `blue` and `red` for branch color
+- `s5` specifies both `blue` and `black` for label color
+- `s6` specifies both `blue` and `black` for branch color
+
+Iroki will raise an error if your color map has any of the above ambiguities.
+
+
 
