@@ -4,11 +4,19 @@
 
 - [Making The Color Map File](#making-the-color-map-file)
   - [File Format](#file-format)
+  - [Default Color](#default-color)
   - [Examples](#examples)
     - [Two Column Color Maps](#two-column-color-maps)
       - [Color labels and branches](#color-labels-and-branches)
       - [Color labels only](#color-labels-only)
       - [Color branches only](#color-branches-only)
+    - [Three Column Color Maps](#three-column-color-maps)
+      - [A simple example](#a-simple-example)
+      - [Without Tags](#without-tags)
+      - [With Tags](#with-tags)
+      - [Some with tags, some without tags](#some-with-tags-some-without-tags)
+      - [Valid but redundant](#valid-but-redundant)
+      - [Invalid color map](#invalid-color-map)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -108,8 +116,6 @@ s1     | red         | green
 s2     | blue        | red
 
 In this example, the label of `s1` will be red while the branch will be green. Similarly, the label for `s2` will be blue and the branch will be red.
-
-#### The color map is flexible
 
 The last example was a simple one, but the color map is actually pretty flexible in the different ways that you can specify colors. Let's take a look.
 
