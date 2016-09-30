@@ -12,9 +12,14 @@ Welcome to the Iroki wiki! Here you will find documentation and tutorials to hel
 ### Input Files
 
 - Newick tree
-- [Color map](https://github.com/mooreryan/iroki/wiki/Color-Map)
 - Name map
 - Biom file
+
+#### Color Map
+
+- [Overview](https://github.com/mooreryan/iroki/wiki/Color-Map-Overview)
+- [Two column color map](https://github.com/mooreryan/iroki/wiki/Two-Column-Color-Map)
+- [Three column color map](https://github.com/mooreryan/iroki/wiki/Three-Column-Color-Map)
 
 ### Running Iroki
 
