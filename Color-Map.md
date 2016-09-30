@@ -143,19 +143,19 @@ In this example, the label of `s1` will be red while the branch will be green. S
 
 Command line options: `--color-branches --color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.nexus.png)
+![A simple example tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.nexus.png)
 
 #### Color labels only
 
 Command line options: `--color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.labels_only.nexus.png)
+![A simple example -- labels only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.labels_only.nexus.png)
 
 #### Color branches only
 
 Command line options: `--color-branches`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.branches_only.nexus.png)
+![A simple example -- branch only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.branches_only.nexus.png)
 
 The last example was a simple one, but the color map is actually pretty flexible in the different ways that you can specify colors. Let's take a look.
 
@@ -176,19 +176,19 @@ s6     |             | blue
 
 Command line options: `--color-branches --color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.nexus.png)
+![Tree without tags](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.nexus.png)
 
 #### Color labels only
 
 Command line options: `--color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.labels_only.nexus.png)
+![Tree without tags -- labels only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.labels_only.nexus.png)
 
 #### Color branches only
 
 Command line options: `--color-branches`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.branches_only.nexus.png)
+![Tree without tags -- branches only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.branches_only.nexus.png)
 
 ### With Tags
 
@@ -221,19 +221,19 @@ s8     |               | branch:blue
 
 Command line options: `--color-branches --color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.nexus.png)
+![Tree with tags](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.nexus.png)
 
 #### Color labels only
 
 Command line options: `--color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.labels_only.nexus.png)
+![Tree with tags -- labels only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.labels_only.nexus.png)
 
 #### Color branches only
 
 Command line options: `--color-branches`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.branches_only.nexus)
+![Tree with tags -- labels only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.branches_only.nexus.png)
 
 ### Some with tags, some without tags
 
@@ -250,19 +250,19 @@ s4     | red           | branch:blue
 
 Command line options: `--color-branches --color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.nexus.png)
+![Tree -- some with tags, some without](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.nexus.png)
 
 #### Color labels only
 
 Command line options: `--color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.labels_only.nexus.png)
+![Tree -- some with tags, some without -- labels only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.labels_only.nexus.png)
 
 #### Color branches only
 
 Command line options: `--color-branches`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.branches_only.nexus)
+![Tree -- some with tags, some without -- labels only](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.branches_only.nexus.png)
 
 ### Valid but redundant
 
