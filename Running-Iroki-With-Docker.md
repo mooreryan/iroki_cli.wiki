@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Running Iroki With Docker](#running-iroki-with-docker)
+  - [Check That Docker Is Working](#check-that-docker-is-working)
+    - [Possible Issues](#possible-issues)
+      - [Linux](#linux)
+      - [Mac](#mac)
+        - [Using Docker for Mac](#using-docker-for-mac)
+        - [Using Docker Toolbox](#using-docker-toolbox)
+  - [Get the iroki_docker script](#get-the-iroki_docker-script)
+  - [Running Iroki](#running-iroki)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Running Iroki With Docker
 
 If you don't have Docker, follow the instructions to install it here:
