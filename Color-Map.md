@@ -149,7 +149,7 @@ Command line options: `--color-branches --color-taxa-names`.
 
 Command line options: `--color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.labels_only.nexus)
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.labels_only.nexus.png)
 
 #### Color branches only
 
@@ -182,13 +182,13 @@ Command line options: `--color-branches --color-taxa-names`.
 
 Command line options: `--color-taxa-names`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.labels_only.nexus)
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.labels_only.nexus.png)
 
 #### Color branches only
 
 Command line options: `--color-branches`.
 
-![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.branches_only.nexus)
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.branches_only.nexus.png)
 
 ### With Tags
 
