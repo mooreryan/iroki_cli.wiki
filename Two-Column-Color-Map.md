@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Two Column Color Maps](#two-column-color-maps)
+  - [Color labels and branches](#color-labels-and-branches)
+  - [Color labels only](#color-labels-only)
+  - [Color branches only](#color-branches-only)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Two Column Color Maps
 
 Each of the examples for the two column color map will add color annotations to the following tree:

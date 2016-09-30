@@ -5,6 +5,8 @@
 - [Making The Color Map File](#making-the-color-map-file)
   - [File Format](#file-format)
   - [Default Color](#default-color)
+  - [Two Column Color Maps](#two-column-color-maps)
+  - [Three Column Color Maps](#three-column-color-maps)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -27,3 +29,11 @@ This has a few implications.
 
 - If a cell in the color map is empty or missing, Iroki will assume that you want that item to be black. If you want to be more explicit, you can but `black` in any blank cell in the following examples.
 - If there are sequences in the tree that are NOT in the color map file, these sequences will also remain black.
+
+## Two Column Color Maps
+
+See [here](https://github.com/mooreryan/iroki/wiki/Two-Column-Color-Map).
+
+## Three Column Color Maps
+
+See [here](https://github.com/mooreryan/iroki/wiki/Three-Column-Color-Map).

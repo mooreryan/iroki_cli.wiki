@@ -1,3 +1,30 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Three Column Color Maps](#three-column-color-maps)
+  - [Command line coloring options with three colomn color maps](#command-line-coloring-options-with-three-colomn-color-maps)
+  - [A simple example](#a-simple-example)
+    - [Color labels and branches](#color-labels-and-branches)
+    - [Color labels only](#color-labels-only)
+    - [Color branches only](#color-branches-only)
+  - [Without Tags](#without-tags)
+    - [Color labels and branches](#color-labels-and-branches-1)
+    - [Color labels only](#color-labels-only-1)
+    - [Color branches only](#color-branches-only-1)
+  - [With Tags](#with-tags)
+    - [Color labels and branches](#color-labels-and-branches-2)
+    - [Color labels only](#color-labels-only-2)
+    - [Color branches only](#color-branches-only-2)
+  - [Some with tags, some without tags](#some-with-tags-some-without-tags)
+    - [Color labels and branches](#color-labels-and-branches-3)
+    - [Color labels only](#color-labels-only-3)
+    - [Color branches only](#color-branches-only-3)
+  - [Valid but redundant](#valid-but-redundant)
+  - [Invalid color map](#invalid-color-map)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Three Column Color Maps
 
 The three column color map is used when you want to color labels and branches separately.
