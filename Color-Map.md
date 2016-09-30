@@ -105,6 +105,14 @@ The three column color map is used when you want to color labels and branches se
 
 The three column color map has the following columns: `name`, `label color`, and `branch color`. 
 
+The following examples will all use the following Newick file.
+
+```
+(s1,(s2,(s3,(s4,(s5,(s6,(s7,s8)))))));
+```
+
+You can download the file [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/three_column_color_map.newick).
+
 ### A simple example
 
 \#Name | Label Color | Branch Color
@@ -113,6 +121,10 @@ s1     | red         | green
 s2     | blue        | red
 
 In this example, the label of `s1` will be red while the branch will be green. Similarly, the label for `s2` will be blue and the branch will be red.
+
+The result
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.nexus.png)
 
 The last example was a simple one, but the color map is actually pretty flexible in the different ways that you can specify colors. Let's take a look.
 
@@ -129,6 +141,10 @@ s4     | red         |
 s5     |             | red
 s6     |             | blue
 
+The result
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.nexus.png)
+
 ### With Tags
 
 Sometimes it is better to be explicit about what you are doing. Therefore you can use tags you can use tags to clarify things.
@@ -141,7 +157,6 @@ The following are all valid tags:
 - `label:#ff0000`
 - `branch:red`
 - `branch:#ff0000`
-
 
 Here is an example of using tags.
 
@@ -156,6 +171,9 @@ s6     | label:red     |
 s7     |               | branch:red
 s8     |               | branch:blue
 
+The result
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.nexus.png)
 
 ### Some with tags, some without tags
 
@@ -163,11 +181,14 @@ You can mix specifying colors with tags and without tags, and Iroki will know wh
 
 \#Name | Label Color   | Branch Color
 -------|---------------|-------------
-s5     | label:blue    | red
-s6     | label:red     | blue
-s7     | blue          | branch:red
-s8     | red           | branch:blue
+s1     | label:blue    | red
+s2     | label:red     | blue
+s3     | blue          | branch:red
+s4     | red           | branch:blue
 
+The result
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.nexus.png)
 
 ### Valid but redundant
 
@@ -175,9 +196,9 @@ This color map is valid, but each row has redundant color specification.
 
 \#Name | Label Color   | Branch Color
 -------|---------------|-------------
-s4     | blue          | label:blue
-s4     | branch:blue   | blue
-s4     | label:blue    | label:blue
+s1     | blue          | label:blue
+s2     | branch:blue   | blue
+s3     | label:blue    | label:blue
 s4     | branch:blue   | branch:blue
 
 ### Invalid color map

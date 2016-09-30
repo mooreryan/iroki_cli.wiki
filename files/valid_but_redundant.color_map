@@ -1,0 +1,5 @@
+#Name	Label Color	Branch Color
+s1	blue	label:blue
+s2	branch:blue	blue
+s3	label:blue	label:blue
+s4	branch:blue	branch:blue

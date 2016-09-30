@@ -1,0 +1,9 @@
+#Name	Label Color	Branch Color
+s1	label:blue	branch:red
+s2	label:red	branch:blue
+s3	branch:blue	label:red
+s4	branch:red	label:blue
+s5	label:blue
+s6	label:red
+s7		branch:red
+s8		branch:blue
