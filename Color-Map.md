@@ -113,6 +113,10 @@ The following examples will all use the following Newick file.
 
 You can download the file [here](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/three_column_color_map.newick).
 
+### Command line coloring options with three colomn color maps
+
+As in the two column color maps, we can specify whether to color labels, branches, or both at the command line. These options have a higher precedence than the color map itself. This means that the command line coloring options will override anything that is in the color map file. For example, if `s1` is specified to have its label colored blue, and its branch colored red, but only the `--color-branches` option is passid to Iroki, any color specifications for labels in the color map will be ignored. The examples that follow will help illustrate this behavior.
+
 ### A simple example
 
 \#Name | Label Color | Branch Color
@@ -122,9 +126,23 @@ s2     | blue        | red
 
 In this example, the label of `s1` will be red while the branch will be green. Similarly, the label for `s2` will be blue and the branch will be red.
 
-The result
+#### Color labels and branches
+
+Command line options: `--color-branches --color-taxa-names`.
 
 ![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.nexus.png)
+
+#### Color labels only
+
+Command line options: `--color-taxa-names`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.labels_only.nexus)
+
+#### Color branches only
+
+Command line options: `--color-branches`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/a_simple_example.branches_only.nexus.png)
 
 The last example was a simple one, but the color map is actually pretty flexible in the different ways that you can specify colors. Let's take a look.
 
@@ -141,9 +159,23 @@ s4     | red         |
 s5     |             | red
 s6     |             | blue
 
-The result
+#### Color labels and branches
+
+Command line options: `--color-branches --color-taxa-names`.
 
 ![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.nexus.png)
+
+#### Color labels only
+
+Command line options: `--color-taxa-names`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.labels_only.nexus)
+
+#### Color branches only
+
+Command line options: `--color-branches`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/without_tags.branches_only.nexus)
 
 ### With Tags
 
@@ -171,9 +203,24 @@ s6     | label:red     |
 s7     |               | branch:red
 s8     |               | branch:blue
 
-The result
+
+#### Color labels and branches
+
+Command line options: `--color-branches --color-taxa-names`.
 
 ![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.nexus.png)
+
+#### Color labels only
+
+Command line options: `--color-taxa-names`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.labels_only.nexus.png)
+
+#### Color branches only
+
+Command line options: `--color-branches`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/with_tags.branches_only.nexus)
 
 ### Some with tags, some without tags
 
@@ -186,9 +233,23 @@ s2     | label:red     | blue
 s3     | blue          | branch:red
 s4     | red           | branch:blue
 
-The result
+#### Color labels and branches
+
+Command line options: `--color-branches --color-taxa-names`.
 
 ![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.nexus.png)
+
+#### Color labels only
+
+Command line options: `--color-taxa-names`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.labels_only.nexus.png)
+
+#### Color branches only
+
+Command line options: `--color-branches`.
+
+![A Simple Example Tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/some_with_tags_some_without.branches_only.nexus)
 
 ### Valid but redundant
 
