@@ -9,6 +9,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+## Overview
+
+See [here](https://github.com/mooreryan/iroki/wiki/Color-Map-Overview).
+
 ## Two Column Color Maps
 
 Each of the examples for the two column color map will add color annotations to the following tree:
