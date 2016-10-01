@@ -21,7 +21,8 @@ Welcome to the Iroki wiki! Here you will find documentation and tutorials to hel
 
 ### Running Iroki
 
-- [Running Iroki With Docker](https://github.com/mooreryan/iroki/wiki/Running-Iroki-With-Docker)
+- [Running Iroki with Docker](https://github.com/mooreryan/iroki/wiki/Running-Iroki-With-Docker)
+- [Annotation precedence](https://github.com/mooreryan/iroki/wiki/Annotation-Precedence)
 
 ## Miscellaneous
 
