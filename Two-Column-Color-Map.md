@@ -9,10 +9,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Overview
-
-See [here](https://github.com/mooreryan/iroki/wiki/Color-Map-Overview).
-
 ## Two Column Color Maps
 
 Each of the examples for the two column color map will add color annotations to the following tree:
@@ -72,3 +68,19 @@ To color branches only, use these options
 and tree will look like this. ([download](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/basic1_branches_only.nex) it)
 
 ![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/basic1_branches_only.nex.png)
+
+### Using tags
+
+Just like in the three column color map, you can use tags in the two column color map to restrict color to either branch or label.
+
+Here is an example.
+
+\#Name | Color
+-------|------
+s1     | label:blue
+s2     | branch:blue
+s3     | blue
+
+This color map says: "Color the label of `s1` blue, color the branch of `s2` blue, and color both the branch and the label of `s3` blue." 
+
+Of course, depending on the command line options passed to Iroki some of these directives may or may not happen.
