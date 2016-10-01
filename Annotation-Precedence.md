@@ -36,3 +36,27 @@ iroki -bte -f annotation_order.newick -o annotation_order.nexus -i annotation_or
 Here is the resulting tree.
 
 ![Annotation order tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/annotation_order.nexus.png)
+
+### Explanation
+
+There is a lot going on in this example. Let's break it down.
+
+#### Name map
+
+The first thing to notice is that the tree file, the color map, and the biom file all use the same sequence names. This is because the color map and the biom file match to the original names in the tree file as opposed to the new names specified in the name map file.
+
+We can think of the name map as the last annotation that Iroki applies.
+
+#### Biom file
+
+Not all sequences in the tree have to be present in the biom file. If a sequence is missing from the biom file, Iroki will ignore that sequence when calculating the color gradient.
+
+#### Color map
+
+Here is where things get interesting. In this example, we are using the color map to override the color gradient Iroki calculated from the biom file.
+
+If the color map was not used, the branch and label of `LeBron (James)` would be green, the branch and label of `s2` would be blue and the branch and label of `s3` would be cyan, the label and branch of `s4` would be a light green, and the label and branch of `s5` would be a light blue.
+
+Because of the color map however, the label of `LeBron (James)` is purple, the label of `s3` is red, the label and branch of `s4` is orange, and the label and branch of `s5` is black.
+
+In this way, we can combine the color map and the biom file to get cool color schemes like coloring the labels based on abundance while coloring the branches by sampling location for example.
