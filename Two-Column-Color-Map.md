@@ -6,6 +6,7 @@
   - [Color labels and branches](#color-labels-and-branches)
   - [Color labels only](#color-labels-only)
   - [Color branches only](#color-branches-only)
+  - [Using tags](#using-tags)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -71,7 +72,7 @@ and tree will look like this. ([download](https://raw.githubusercontent.com/wiki
 
 ### Using tags
 
-Just like in the three column color map, you can use tags in the two column color map to restrict color to either branch or label.
+Just like in the [three column color map](https://github.com/mooreryan/iroki/wiki/Three-Column-Color-Map), you can use tags in the two column color map to restrict color to either branch or label.
 
 Here is an example.
 
