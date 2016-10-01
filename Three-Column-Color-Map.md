@@ -25,6 +25,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+## Overview
+
+See [here](https://github.com/mooreryan/iroki/wiki/Color-Map-Overview).
+
 ## Three Column Color Maps
 
 The three column color map is used when you want to color labels and branches separately.
