@@ -26,7 +26,7 @@ We will pass both `--color-branches` and `--color-taxa-names` so that we may foc
 
 The files look like this
 
-![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/annotation_order_files.png)
+![Annotation order files](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/annotation_order_files.png)
 
 This is the `iroki` command used to generate the Nexus file.
 
@@ -35,4 +35,4 @@ iroki -bte -f annotation_order.newick -o annotation_order.nexus -i annotation_or
 ```
 Here is the resulting tree.
 
-![basic1.png](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/annotation_order.nexus.png)
+![Annotation order tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/annotation_order.nexus.png)
