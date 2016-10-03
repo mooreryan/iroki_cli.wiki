@@ -52,8 +52,14 @@ iroki -bte --biom biom_example.two_sample.biom --infile biom_example.newick --ou
 
 And this is how it looks!
 
-![Two sample biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/biom_example.two_sample.nexus.png)
+![Two sample biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/biom_example.two_sample.png)
 
 Of course this is a contrived example to show you how things look.
+
+So what's going on with this?
+
+Sequences that are only present in `Sample 1` are green (`#00ff00`). Those that are only in `Sample 2` are blue (`#0000ff`). Those sequences that have the same abundance in both `Sample 1` and `Sample 2` are cyan (`#00ffff`), which is the exact light mixture of the green and blue. Sequences that are in between fall in the green-blue color gradient.
+
+In this tree the `a`, sequences are only present in `Sample 1`, so they are blue, with the darker blue reprenting sequences at higher abundance in that sampl. The `c` sequences are the same but for `Sample 2`. And the `b` sequences are present in both samples. `b1` is more abundant in `Sample 1` so it is greener, `b2` is equally abundant in both, so it is a shade of cyan, and `b3` is more abundant in `Sample 2` so it is more blue than green.
 
 
