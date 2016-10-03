@@ -42,7 +42,17 @@ The [newick tree](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/b
 
 And the [biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/files/biom_example.two_sample.biom) looks like this
 
-![Two sample biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/biom_example.two_sample.png)
+\#Name | Sample 1 | Sample 2
+-------|----------|---------
+a1     | 10       | 0
+a2     | 5        | 0
+a3     | 1        | 0
+b1     | 7        | 5
+b2     | 5        | 5
+b3     | 5        | 7
+c1     | 0        | 10
+c2     | 0        | 5
+c3     | 0        | 1
 
 And the Iroki command
 
