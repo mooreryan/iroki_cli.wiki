@@ -17,7 +17,7 @@ Welcome to the Iroki wiki! Here you will find documentation and tutorials to hel
   - [Two column color map](https://github.com/mooreryan/iroki/wiki/Two-Column-Color-Map)
   - [Three column color map](https://github.com/mooreryan/iroki/wiki/Three-Column-Color-Map)
 - [Name map](https://github.com/mooreryan/iroki/wiki/Name-Map)
-- Biom file
+- [Biom file](https://github.com/mooreryan/iroki/wiki/Biom-File)
 
 ### Running Iroki
 
