@@ -52,7 +52,7 @@ iroki -bte --biom biom_example.two_sample.biom --infile biom_example.newick --ou
 
 And this is how it looks!
 
-![Two sample biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/biom_example.two_sample.png)
+![Two sample biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/biom_example.two_sample.nexus.png)
 
 Of course this is a contrived example to show you how things look.
 
