@@ -2,9 +2,9 @@
 begin taxa;
 dimensions ntax=9;
 taxlabels
-'a1'[&!color="#B8FFB8"]
+'a1'[&!color="#00FF00"]
 'a2'[&!color="#66FF66"]
-'a3'[&!color="#00FF00"]
+'a3'[&!color="#B8FFB8"]
 'b1'[&!color="#3DFFC8"]
 'b2'[&!color="#66FFFF"]
 'b3'[&!color="#3DC8FF"]
@@ -15,7 +15,7 @@ taxlabels
 end;
 
 begin trees;
-  tree tree_1 = [&R] (('a1'[&!color="#B8FFB8"],'a2'[&!color="#66FF66"],'a3'[&!color="#00FF00"]),('b1'[&!color="#3DFFC8"],'b2'[&!color="#66FFFF"],'b3'[&!color="#3DC8FF"]),('c1'[&!color="#0000FF"],'c2'[&!color="#6666FF"],'c3'[&!color="#B8B8FF"]));
+  tree tree_1 = [&R] (('a1'[&!color="#00FF00"],'a2'[&!color="#66FF66"],'a3'[&!color="#B8FFB8"]),('b1'[&!color="#3DFFC8"],'b2'[&!color="#66FFFF"],'b3'[&!color="#3DC8FF"]),('c1'[&!color="#0000FF"],'c2'[&!color="#6666FF"],'c3'[&!color="#B8B8FF"]));
 
 end;
 
