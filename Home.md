@@ -27,3 +27,4 @@ Welcome to the Iroki wiki! Here you will find documentation and tutorials to hel
 ## Miscellaneous
 
 - [All available color names](https://github.com/mooreryan/iroki/wiki/Colors)
+- [FigTree Issues](https://github.com/mooreryan/iroki/wiki/FigTree-Issues)
