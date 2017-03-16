@@ -64,7 +64,7 @@ And this is how it looks!
 
 ![Two sample biom file](https://raw.githubusercontent.com/wiki/mooreryan/iroki/images/biom_example.two_sample.nexus.png)
 
-**HHH's pro tip!***: If you have one sample that where the nodes with highest abundance also have a high abundance relative to the other sample, put that sample in column 1, and you will get a nice greenish tree.
+*HHH's pro tip!*: If you have one sample that where the nodes with highest abundance also have a high abundance relative to the other sample, put that sample in column 1, and you will get a nice greenish tree.
 
 Of course this is a contrived example to show you how things look.
 
