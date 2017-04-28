@@ -3,6 +3,8 @@
 ![kelly.pdf](https://github.com/mooreryan/iroki/blob/master/assets/kelly_info/kelly.pdf)
 
 ## Text version
+
+```
  1: Purple          (#875692)
  2: Orange          (#F38400)
  3: Light Blue      (#A1CAF1)
@@ -22,3 +24,4 @@
 17: Reddish orange  (#E25822)
 18: Olive green     (#2B3D26)
 19: Yellow          (#F3C300)
+```
