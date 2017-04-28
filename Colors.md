@@ -2,6 +2,10 @@
 
 Iroki recognizes a large number of color names and will automatically translate these to hex codes for you. 
 
+## Kelly Auto Color Palette
+
+The Kelly color palette key can be found [here](https://github.com/mooreryan/iroki/blob/master/assets/kelly_color_key.html).
+
 ## Available Colors
 
 The following colors may be used in the color map file instead of hex codes.
