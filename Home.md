@@ -1,3 +1,5 @@
+**NOTE**: THE IROKI COMMAND LINE APP IS NO LONGER MAINTAINED.  ALL FUTURE WORK WILL BE WITH THE WEB APP: https://github.com/mooreryan/iroki , www.iroki.net.  Furthermore, this documentation no longer applies to the web app.
+
 # Iroki Wiki
 
 Welcome to the Iroki wiki! Here you will find documentation and tutorials to help you with installing and using Iroki.
