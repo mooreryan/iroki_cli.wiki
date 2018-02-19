@@ -1,6 +1,6 @@
 # Kelly Auto Color Palette
 
-![kelly.pdf](https://github.com/mooreryan/iroki/blob/master/assets/kelly_info/kelly.pdf)
+![kelly.pdf](https://github.com/mooreryan/iroki_cli/blob/master/assets/kelly_info/kelly.pdf)
 
 ## Text version
 
